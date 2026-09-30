@@ -20,7 +20,7 @@ I build web apps and educational games — including a Computational Thinking le
 - Typing Code Game [Play](https://typing-code-game.app)
 - Typing Math Game [Play](https://typing-math-game.vercel.app)
 - Link Number [Play](https://link-number.vercel.app)
-- Robot Obstacle [Play](https://robot-brainiac.vercel.app)
+- Robot Obstacle [Play](https://robot-obstacle.vercel.app)
 ---
  
 📫 **Email:** kheangsivechheng@email.com  
